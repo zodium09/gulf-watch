@@ -1,9 +1,7 @@
 {
-  "state": "failed",
-  "attemptedIssueDate": "2026-11-28",
-  "startedAt": "2026-11-28T07:44:58.351Z",
-  "completedAt": "2026-11-28T07:45:25.595Z",
-  "retainedPrevious": true,
-  "issueDate": "2026-11-27",
-  "error": "fetch failed"
+  "state": "succeeded",
+  "issueDate": "2026-11-29",
+  "startedAt": "2026-11-29T07:23:41.591Z",
+  "completedAt": "2026-11-29T07:23:58.631Z",
+  "retainedPrevious": false
 }
