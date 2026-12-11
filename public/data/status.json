@@ -1,7 +1,9 @@
 {
-  "state": "succeeded",
+  "state": "failed",
+  "attemptedIssueDate": "2026-12-11",
+  "startedAt": "2026-12-11T15:01:43.865Z",
+  "completedAt": "2026-12-11T15:01:46.775Z",
+  "retainedPrevious": true,
   "issueDate": "2026-12-10",
-  "startedAt": "2026-12-10T14:27:09.383Z",
-  "completedAt": "2026-12-10T14:27:40.454Z",
-  "retainedPrevious": false
+  "error": "HTTP 403: s3.waw3-1.cloudferro.com: <?xml version=\"1.0\" encoding=\"UTF-8\"?><Error><Code>AccessDenied</Code><Message></Message><BucketName>mdl-arco-time-043</BucketName><RequestId>tx00000f36da8c8fb1"
 }
