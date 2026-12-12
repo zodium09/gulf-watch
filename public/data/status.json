@@ -1,9 +1,9 @@
 {
   "state": "failed",
-  "attemptedIssueDate": "2026-12-11",
-  "startedAt": "2026-12-11T15:01:43.865Z",
-  "completedAt": "2026-12-11T15:01:46.775Z",
+  "attemptedIssueDate": "2026-12-12",
+  "startedAt": "2026-12-12T14:45:30.257Z",
+  "completedAt": "2026-12-12T14:46:37.276Z",
   "retainedPrevious": true,
   "issueDate": "2026-12-10",
-  "error": "HTTP 403: s3.waw3-1.cloudferro.com: <?xml version=\"1.0\" encoding=\"UTF-8\"?><Error><Code>AccessDenied</Code><Message></Message><BucketName>mdl-arco-time-043</BucketName><RequestId>tx00000f36da8c8fb1"
+  "error": "HTTP 429: api.open-meteo.com: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}"
 }
