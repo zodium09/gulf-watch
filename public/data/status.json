@@ -1,9 +1,7 @@
 {
-  "state": "failed",
-  "attemptedIssueDate": "2027-01-01",
-  "startedAt": "2027-01-01T06:50:00.923Z",
-  "completedAt": "2027-01-01T06:50:50.151Z",
-  "retainedPrevious": true,
-  "issueDate": "2026-12-31",
-  "error": "The operation was aborted due to timeout"
+  "state": "succeeded",
+  "issueDate": "2027-01-02",
+  "startedAt": "2027-01-02T06:06:23.667Z",
+  "completedAt": "2027-01-02T06:06:44.883Z",
+  "retainedPrevious": false
 }
